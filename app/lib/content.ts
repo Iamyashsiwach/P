@@ -51,12 +51,12 @@ export const about = {
     { term: 'Currently', value: 'Accenture' },
     { term: 'Background', value: 'BCA, Chandigarh University · 2025' },
     { term: 'Focus', value: 'Problems, products, and the people who ship them' },
-    { term: 'Led', value: 'Blue Layer Studio · Starknet and Aleo chapters, Chandigarh' },
+    { term: 'Led', value: 'Xpanix · Starknet and Aleo chapters, Chandigarh' },
   ],
   paragraphs: [
     'I started building because I wanted things that did not exist yet — an air quality monitor for my parents’ flat, an AR game, a copy-trading bot at 3am during a hackathon. Every one of them started with a problem, not a stack.',
     'Shipping whole products on my own, from the database to the deploy, taught me the technology. It also taught me that most projects do not fail on the code. They fail on an unclear problem, a misread user, or a team pulling in different directions.',
-    'Blue Layer Studio is where that clicked. For the better part of two years I ran client work start to finish, my own name on the invoice, growing from just me to a team of six across time zones. The build was the easy part; the job was understanding what each client actually needed and getting everyone moving toward it. Leading the Starknet and Aleo chapters in Chandigarh was the same job, with a room instead of a codebase.',
+    'Xpanix is where that clicked. For the better part of two years I ran client work start to finish, my own name on the invoice, growing from just me to a team of six across time zones. The build was the easy part; the job was understanding what each client actually needed and getting everyone moving toward it. Leading the Starknet and Aleo chapters in Chandigarh was the same job, with a room instead of a codebase.',
     'That is where I am heading: the problem before the product, and the people and decisions that turn a plan into something real. Accenture is where I am learning how large organisations make those calls.',
   ],
   portrait: { src: '/Hero_img.jpeg', alt: 'Yash Siwach' },
@@ -219,7 +219,7 @@ export const work = {
       image: '/sparksync.png',
     },
     {
-      title: 'Blue Layer Studio',
+      title: 'Xpanix',
       year: '2024',
       role: 'Ran the studio · built the site',
       blurb:
@@ -410,7 +410,7 @@ export const stack = {
       label: 'Data',
       items: [
         { name: 'MongoDB', note: 'document stores, client projects' },
-        { name: 'RAG', note: "retrieval-augmented search, Blue Layer's case studies" },
+        { name: 'RAG', note: "retrieval-augmented search, Xpanix's case studies" },
         {
           name: 'Anthropic Claude SDK',
           note: 'MCP and the Claude Agent SDK — Claude Certified Architect',
