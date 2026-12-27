@@ -15,7 +15,7 @@ export const profile = {
   statement: 'Turning ‘we should’ into ‘we did.’',
   email: 'iam@yashsiwach.in',
   location: 'Gurugram, Haryana, India',
-  resume: 'https://drive.google.com/file/d/1ZKDsqFIP8bYJbzc60ojeXw0EfuP5OBux/view?usp=sharing',
+  resume: 'https://drive.google.com/file/d/1vlLJ22L4X6x2Pk5SXVICZO6xxkeMuNSn/view?usp=sharing',
   socials: [
     { label: 'GitHub', href: 'https://github.com/iamyashsiwach' },
     { label: 'X', href: 'https://x.com/yashsiwachx' },
