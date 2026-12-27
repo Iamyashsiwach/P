@@ -57,7 +57,8 @@ export const about = {
     'I started building because I wanted things that did not exist yet — an air quality monitor for my parents’ flat, an AR game, a copy-trading bot at 3am during a hackathon. Every one of them started with a problem, not a stack.',
     'Shipping whole products on my own, from the database to the deploy, taught me the technology. It also taught me that most projects do not fail on the code. They fail on an unclear problem, a misread user, or a team pulling in different directions.',
     'Xpanix is where that clicked. For the better part of two years I ran client work start to finish, my own name on the invoice, growing from just me to a team of six across time zones. The build was the easy part; the job was understanding what each client actually needed and getting everyone moving toward it. Leading the Starknet and Aleo chapters in Chandigarh was the same job, with a room instead of a codebase.',
-    'That is where I am heading: the problem before the product, and the people and decisions that turn a plan into something real. Accenture is where I am learning how large organisations make those calls.',
+    'At Accenture I am on a team that builds AI agents for software delivery. They take on the repeatable parts of developing, testing and maintaining applications, work that would otherwise be done by hand, so engineering teams get time back for the parts that need judgement. It is the same habit as before, inside a much larger organisation: find the work that slows people down, then build something that takes it off them.',
+    'That is where I am heading: the problem before the product, and the people and decisions that turn a plan into something real. Accenture is also where I am learning how large organisations make those calls.',
   ],
   portrait: { src: '/Hero_img.jpeg', alt: 'Yash Siwach' },
 } as const;
